@@ -1,5 +1,9 @@
 # Audio Equalizer - Digital Signal Processing Project
 
+## Repository
+- **GitHub**: [https://github.com/hoang-toeic-topik/equalizer](https://github.com/hoang-toeic-topik/equalizer)
+- **Branch**: `develop`
+
 ## Overview
 This project implements a digital audio equalizer with support for three different filtering methods:
 - **FIR (Finite Impulse Response)** - Using Hamming window
@@ -54,15 +58,24 @@ This project implements a digital audio equalizer with support for three differe
 
 ## Installation
 
-### 1. Activate Virtual Environment
+### 1. Clone the Repository
 ```bash
-# From project root directory
-source venv/bin/activate
+git clone git@github.com:hoang-toeic-topik/equalizer.git
+cd equalizer
+git checkout develop
 ```
 
-### 2. Install Dependencies
+### 2. Create and Activate Virtual Environment
 ```bash
-pip install -r equalizer_project/requirements.txt
+python -m venv venv
+source venv/bin/activate  # Linux/macOS
+# or
+venv\Scripts\activate  # Windows
+```
+
+### 3. Install Dependencies
+```bash
+pip install -r requirements.txt
 ```
 
 ## Usage
@@ -95,7 +108,6 @@ eq.plot_spectrum(audio_data / 32767.0, equalized, "My Equalizer")
 
 ### Running Tests
 ```bash
-cd equalizer_project
 python test_equalizer.py
 ```
 
@@ -117,7 +129,7 @@ After running the test script, you'll get:
 
 ## Project Structure
 ```
-equalizer_project/
+equalizer/
 ├── equalizer.py          # Core equalizer implementation
 ├── test_equalizer.py     # Test script
 ├── requirements.txt      # Python dependencies
